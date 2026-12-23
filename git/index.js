@@ -1,13 +1,6 @@
-<<<<<<< HEAD
-console.log("welcome to the git course")
- 
-for(var i=0;i<5;i++){
-    console.log("git");
-}
-=======
-console.log("welcome to the git playlist");
+console.log(" Hello and welcome to the git course");
 for(var i=0; i<5; i++){
-    console.log("git playlist");
+    console.log("git course");
 }
  
->>>>>>> main
+console.log("changes from the bug branch");
